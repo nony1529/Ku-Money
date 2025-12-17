@@ -9,7 +9,7 @@ const connectDB = async () => {
     }
 
     // Database name defined here
-    const dbName = 'ku-money';
+    const dbName = 'nony';
 
     await mongoose.connect(mongoUri, {
       useNewUrlParser: true,
